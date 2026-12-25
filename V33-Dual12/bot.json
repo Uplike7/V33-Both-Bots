@@ -1,0 +1,26 @@
+{
+  "bot": "Dual12",
+  "expected": {
+    "standard": {
+      "endCAD": 250490.3083178,
+      "trades": 1629,
+      "maxDDpct": 21.8666385,
+      "dayDDpct": 10.5474431,
+      "monthDDpct": 15.0082052
+    },
+    "triple": {
+      "endCAD": 139913.8070438,
+      "trades": 1627,
+      "maxDDpct": 23.7004977,
+      "dayDDpct": 10.518223,
+      "monthDDpct": 15.0483292
+    },
+    "joint": {
+      "endCAD": 12876.3484298,
+      "trades": 1537,
+      "maxDDpct": 17.3116692,
+      "dayDDpct": 7.7040635,
+      "monthDDpct": 11.856333
+    }
+  }
+}

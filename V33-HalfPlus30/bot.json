@@ -1,0 +1,26 @@
+{
+  "bot": "HalfPlus30",
+  "expected": {
+    "standard": {
+      "endCAD": 212276.4504933,
+      "trades": 1629,
+      "maxDDpct": 15.7580293,
+      "dayDDpct": 10.5451436,
+      "monthDDpct": 13.3064705
+    },
+    "triple": {
+      "endCAD": 99156.9123053,
+      "trades": 1626,
+      "maxDDpct": 16.6681712,
+      "dayDDpct": 8.9398127,
+      "monthDDpct": 12.6859588
+    },
+    "joint": {
+      "endCAD": 11417.9833298,
+      "trades": 1504,
+      "maxDDpct": 15.0855406,
+      "dayDDpct": 6.8104934,
+      "monthDDpct": 10.791069
+    }
+  }
+}
